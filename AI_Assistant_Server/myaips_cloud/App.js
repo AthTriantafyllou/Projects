@@ -816,7 +816,7 @@ function App() {
 
 
   // -------------------------------
-  // GOOGLE till line 1122
+  // GOOGLE till line 1012
   // -------------------------------
 
   const togglegoogleMode = async () => {
